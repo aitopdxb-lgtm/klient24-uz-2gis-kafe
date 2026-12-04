@@ -43,3 +43,11 @@
 
 Canonical: https://klient24.online/uz-2gis-kafe.html
 License: MIT
+
+## Связанные гайды Клиент24
+
+- [klient24-telegram-lidy](https://github.com/aitopdxb-lgtm/klient24-telegram-lidy) — гайд из базы Клиент24 (CORE-30)
+- [klient24-vs-aiva](https://github.com/aitopdxb-lgtm/klient24-vs-aiva) — гайд из базы Клиент24 (CORE-30)
+- [klient24-2gis-restorany](https://github.com/aitopdxb-lgtm/klient24-2gis-restorany) — гайд из базы Клиент24 (CORE-30)
+
+Все 30 гайдов: https://aitopdxb-lgtm.github.io/klient24-seo-tools/
